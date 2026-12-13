@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="960" viewBox="0 0 640 480" role="img" aria-label="QXqin · Remote Sensing / Robotics">
-<defs><filter id="ghEdgeBlur" filterUnits="userSpaceOnUse" x="-40" y="-40" width="720" height="560"><feGaussianBlur stdDeviation="14.5"/></filter><mask id="ghEdge" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="480"><rect fill="#fff" width="640" height="480" rx="9"/></mask></defs><g mask="url(#ghEdge)">
+<defs><clipPath id="ghA"><rect width="640" height="480" rx="9"/></clipPath></defs><g clip-path="url(#ghA)">
 
 <!-- 640 x 480 drawing surface. Back wall, out-of-focus server racks, wiring. -->
 <defs>
